@@ -1,0 +1,12 @@
+{
+ "films": [
+  {
+   "id": "machine",
+   "file": "../rube-goldberg/machine.mp4",
+   "poster": "../rube-goldberg/poster.jpg",
+   "title": "The Lamp-Lighting Machine",
+   "says": "One marble, a great deal of bother, and a lamp.",
+   "v": "2026-12-24"
+  }
+ ]
+}
