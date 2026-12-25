@@ -4,7 +4,7 @@ Short films from the Game Channel. The newest runs first.
 
 **Watch: https://roygbiv36.github.io/picture-house/**
 
-This repo holds only finished films and the page that shows them.
+This repo holds only finished films and the page that shows them. Who recorded the sounds, and under which licence: [CREDITS.md](CREDITS.md).
 
 | | Keyboard and mouse | Controller | Touch |
 |---|---|---|---|

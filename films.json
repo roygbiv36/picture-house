@@ -1,6 +1,14 @@
 {
  "films": [
   {
+   "id": "trout",
+   "file": "trout.mp4",
+   "poster": "trout.jpg",
+   "title": "The Trout",
+   "says": "It jumps. It knows something. It is gone.",
+   "v": "2026-12-25a"
+  },
+  {
    "id": "machine",
    "file": "../rube-goldberg/machine.mp4",
    "poster": "../rube-goldberg/poster.jpg",
