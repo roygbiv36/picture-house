@@ -6,7 +6,8 @@
    "poster": "trout.jpg",
    "title": "The Trout",
    "says": "It jumps. It knows something. It is gone.",
-   "v": "2026-12-25a"
+   "v": "2026-12-25b",
+   "loop": true
   },
   {
    "id": "machine",
