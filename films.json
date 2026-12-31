@@ -1,6 +1,14 @@
 {
  "films": [
   {
+   "id": "slope",
+   "file": "slope-trailer.mp4",
+   "poster": "slope-trailer.jpg",
+   "title": "Slope",
+   "says": "The trailer. Real units, real places, one battle for the ground.",
+   "v": "2026-12-31"
+  },
+  {
    "id": "trout",
    "file": "trout.mp4",
    "poster": "trout.jpg",
